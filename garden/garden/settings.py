@@ -39,6 +39,12 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'apps.area',
+    'apps.blog',
+    'apps.gallery',
+    'apps.main',
+    'apps.memory',
+    'apps.workshop',
+    'apps.search',
 ]
 
 MIDDLEWARE = [
